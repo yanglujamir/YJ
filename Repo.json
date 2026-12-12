@@ -1,0 +1,8 @@
+{
+    "name": "Wumaobi Repository",
+    "description": "Custom plugin repository",
+    "manifestVersion": 1,
+    "pluginLists": [
+        "https://githubusercontent.com"
+    ]
+}
