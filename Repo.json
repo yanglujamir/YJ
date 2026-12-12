@@ -3,6 +3,6 @@
     "description": "Custom plugin repository",
     "manifestVersion": 1,
     "pluginLists": [
-        "https://raw.githubusercontent.com/yanglujamir/YJ/main/plugins.json"
+        "https://raw.githubusercontent.com/yanglujamir/YJ/refs/heads/main/Repo.json"
     ]
 }
