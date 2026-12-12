@@ -3,6 +3,6 @@
     "description": "Custom plugin repository",
     "manifestVersion": 1,
     "pluginLists": [
-        "https://githubusercontent.com"
+        "https://githubusercontent.com/yanglujamir/YJ/main/plugins.json"
     ]
 }
